@@ -1,0 +1,80 @@
+/* GRADIENT CERAH */
+.bright-nav {
+    background: linear-gradient(90deg, #3ABEF9, #6A4BFF);
+    padding: 18px 0;
+}
+
+/* Tombol profil */
+.btn-bright {
+    background: #ffffff;
+    color: #4c43ff;
+    font-weight: 600;
+    border-radius: 8px;
+    box-shadow: 0 3px 10px rgba(255,255,255,0.4);
+    transition: 0.3s;
+}
+.btn-bright:hover {
+    background: #e8e8ff;
+    color: #2a20c9;
+}
+
+/* Menu aesthetic */
+.nav-underline {
+    position: relative;
+    color: #ffffff !important;
+    font-weight: 600;
+    padding-bottom: 5px;
+    letter-spacing: 0.3px;
+}
+
+.nav-underline::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 3px;
+    background: #ffffff;
+    transform: scaleX(0);
+    transition: 0.3s;
+    border-radius: 10px;
+}
+
+.nav-underline:hover::after,
+.nav-underline.active::after {
+    transform: scaleX(1);
+}
+ .nav-orange {
+        background: linear-gradient(90deg, #ff8f1f, #ffb84d);
+    }
+
+    /* Jarak navbar */
+    .navbar-nav .nav-link {
+        padding: 10px 18px;
+        font-weight: 500;
+        color: white;
+        position: relative;
+        transition: 0.3s;
+    }
+
+    /* Garis bawah saat hover */
+    .navbar-nav .nav-link::after {
+        content: "";
+        position: absolute;
+        width: 0;
+        height: 3px;
+        background: white;
+        left: 50%;
+        bottom: 0;
+        transform: translateX(-50%);
+        transition: 0.3s ease;
+    }
+    .navbar-nav .nav-link:hover::after,
+    .navbar-nav .nav-link.active::after {
+        width: 60%;
+    }
+
+    /* Logo kiri lebih ke tepi */
+    .navbar-brand img {
+        margin-left: -10px; /* bisa ditambah -20 jika ingin lebih kiri */
+    }
